@@ -1,4 +1,4 @@
-Steps to setup local development environment
+Guide to setup local development environment
 
 1. Setup cgm-api.
 
