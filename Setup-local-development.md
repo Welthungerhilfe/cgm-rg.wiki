@@ -1,6 +1,6 @@
 Guide to setup local development environment
 
-1. Setup cgm-api.
+1. Setup **cgm-api**.
 
     a. Clone the cgm-api repo
 
@@ -30,7 +30,7 @@ Guide to setup local development environment
     where the -v flag removes all named volumes.
 
 
-2. Insert the data in cgm-api using cgm-ETL
+2. Insert the data in cgm-api using **cgm-etl**
 
     a. Clone the repo
 
@@ -50,7 +50,7 @@ Guide to setup local development environment
     `docker run -it --rm --add-host="localhost:'YOUR IP ADDRESS'" --name etl_service_1_0 etlservice:1.0`
 
 
-3. Setup cgm-rg
+3. Setup **cgm-rg**
 
     a. Clone the repo 
     
@@ -76,7 +76,7 @@ Guide to setup local development environment
     `docker run -it --rm --add-host="localhost:'YOUR IP ADDRESS'" --name rg_service_1_0 rgservice:1.0`
 
 
-4. Setup cgm-tagging tool
+4. Setup **cgm-tagging-tool**
 
     a. Clone the repo
     
@@ -97,4 +97,4 @@ Guide to setup local development environment
     yarn serve
     ```
 
-    e. If successfull, open the link http://localhost:8080/ to inspect the scans which have results
+    e. If successful, open the link http://localhost:8080/ to inspect the scans which have results
