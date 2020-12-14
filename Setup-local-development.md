@@ -56,7 +56,10 @@ Guide to setup local development environment
 
     a. Clone the repo 
     
-    `git clone git@github.com:Welthungerhilfe/cgm-rg.git`
+    ```
+    git clone git@github.com:Welthungerhilfe/cgm-rg.git
+    git checkout develop
+    ```
 
     b. Change Dir
     
