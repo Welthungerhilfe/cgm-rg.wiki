@@ -44,9 +44,7 @@ Guide to setup local development environment
 
     `docker build --tag etlservice:1.0 --file ./Dockerfile .`
 
-    d. Get the ip address of the local machine. Use below command for linux OS
-
-    `ifconfig` 
+    d. Get the ip address of the local machine. (e.g. for Unix you can use: `ifconfig`)
 
     e. Use the IP address from the previous step and run the docker container to upload scans to cgm-api
     `docker run -it --rm --add-host="localhost:'YOUR IP ADDRESS'" --name etl_service_1_0 etlservice:1.0`
