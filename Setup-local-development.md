@@ -49,7 +49,7 @@ Guide to setup local development environment
     `ifconfig` 
 
     e. Use the IP address from the previous step and run the docker container to upload scans to cgm-api
-    `docker run -it --add-host="localhost:'YOUR IP ADDRESS'" --name etl_service_1_0 etlservice:1.0`
+    `docker run -it --rm --add-host="localhost:'YOUR IP ADDRESS'" --name etl_service_1_0 etlservice:1.0`
 
 
 3. Setup cgm-rg
