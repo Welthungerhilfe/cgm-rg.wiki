@@ -59,19 +59,26 @@ Guide to setup local development environment
     git checkout develop
     ```
 
-    b. Change Dir
+    b. run mongodb locally
+
+    ```
+    docker pull mongo
+    docker run -d -p 27017-27019:27017-27019 --name mongodb mongo:latest
+    ```
+
+    c. Change Dir
     
     `cd cgm-rg`
 
-    c. Build the cgm-rg image 
+    d. Build the cgm-rg image 
     
     `docker build --tag rgservice:1.0 --file ./Dockerfile .`
 
-    d. Get the ip address of the local machine. Use below command for linux OS
+    e. Get the ip address of the local machine. Use below command for linux OS
     
     `ifconfig` 
 
-    e. Use the IP address from the previous step and Run the cgm-rg container to perform result generation
+    f. Use the IP address from the previous step and Run the cgm-rg container to perform result generation
     
     `docker run -it --rm --add-host="localhost:'YOUR IP ADDRESS'" --name rg_service_1_0 rgservice:1.0`
 
