@@ -38,7 +38,7 @@ Guide to setup local development environment
 
     b. Change dir
 
-    `cd cgm-etl`
+    `cd test_script`
 
     c. Create docker image
 
