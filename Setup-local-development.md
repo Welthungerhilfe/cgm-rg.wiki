@@ -30,11 +30,11 @@ Guide to setup local development environment
     where the -v flag removes all named volumes.
 
 
-2. Insert the data in cgm-api using **cgm-etl**
+2. Insert the data in cgm-api using **cgm-ingestion-tool**
 
     a. Clone the repo
 
-    `git clone git@ssh.dev.azure.com:v3/cgmorg/ChildGrowthMonitor/cgm-etl`
+    `git clone git@github.com:Welthungerhilfe/cgm-ingestion-tool.git`
 
     b. Change dir
 
