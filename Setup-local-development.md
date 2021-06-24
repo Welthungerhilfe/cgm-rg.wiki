@@ -38,7 +38,7 @@ Guide to setup local development environment
 
     b. Change dir
 
-    `cd test_script`
+    `cd cgm-ingestion-tool/test_script`
 
     c. Create docker image
 
