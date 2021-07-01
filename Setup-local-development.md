@@ -64,7 +64,7 @@ Guide to setup local development environment
     
     `docker build --tag rgservice:1.0 --file ./Dockerfile .`
 
-    c. Get the ip address of the local machine. Use below command for linux OS
+    c. Get the ip address of the local machine. Use below command for Unix
     
     `ifconfig` 
 
