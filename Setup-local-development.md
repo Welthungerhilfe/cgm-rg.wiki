@@ -59,19 +59,16 @@ Guide to setup local development environment
     cd cgm-rg
     git checkout main
     ```
-    b. Change Dir
-    
-    `cd cgm-rg`
 
-    c. Build the cgm-rg image 
+    b. Build the cgm-rg image 
     
     `docker build --tag rgservice:1.0 --file ./Dockerfile .`
 
-    d. Get the ip address of the local machine. Use below command for linux OS
+    c. Get the ip address of the local machine. Use below command for linux OS
     
     `ifconfig` 
 
-    e. Use the IP address from the previous step and Run the cgm-rg container to perform result generation
+    d. Use the IP address from the previous step and Run the cgm-rg container to perform result generation
     
     `docker run -it --rm --add-host="localhost:'YOUR IP ADDRESS'" --name rg_service_1_0 rgservice:1.0`
 
