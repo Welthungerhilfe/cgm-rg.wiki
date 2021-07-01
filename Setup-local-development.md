@@ -57,7 +57,7 @@ Guide to setup local development environment
     ```
     git clone git@github.com:Welthungerhilfe/cgm-rg.git
     cd cgm-rg
-    git checkout develop
+    git checkout main
     ```
     b. Change Dir
     
