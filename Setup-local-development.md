@@ -88,8 +88,13 @@ Guide to setup local development environment
     `VUE_APP_API_BASE_URL=http://localhost:5001`
 
     d. Run the tagging api inside node docker image
-    ```sh
+    ```bash
     docker run -it -p 8080:8080 -w /home/node/app --rm -v $(pwd):/home/node/app node:latest bash
+    ```
+
+    Inside this container, please run:
+
+    ```bash
     yarn
     yarn serve
     ```
