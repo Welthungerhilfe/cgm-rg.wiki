@@ -83,7 +83,7 @@ Guide to setup local development environment
 
     `cd cgm-tagging-tool`
 
-    c. Check the file .env.development. If VUE_APP_API_BASE_URL is localhost:8080, change it to below line
+    c. Check the file `.env.development`. If `VUE_APP_API_BASE_URL` is `localhost:8080`, change it to below line
 
     `VUE_APP_API_BASE_URL=http://localhost:5001`
 
@@ -99,4 +99,4 @@ Guide to setup local development environment
     yarn serve
     ```
 
-    e. If successful, open the link http://localhost:8080/ to inspect the scans which have results
+    e. If successful, open the link <http://localhost:8080/> to inspect the scans which have results
