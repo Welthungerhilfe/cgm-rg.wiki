@@ -70,7 +70,7 @@ Guide to setup local development environment
 
     d. Use the IP address from the previous step and Run the cgm-rg container to perform result generation
     
-    `docker run -it --rm --add-host="localhost:'YOUR IP ADDRESS'" --name rg_service_1_0 rgservice:1.0`
+    `docker run -it -v $(pwd)/src:/app/src --rm --add-host="localhost:'YOUR IP ADDRESS'" --name rg_service_1_0 rgservice:1.0`
 
 
 4. Setup **cgm-tagging-tool**
