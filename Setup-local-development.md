@@ -15,7 +15,7 @@ Guide to setup local development environment
     `docker-compose up -d --build`
 
     Note:
-    This may not be upto date steps to setup cgm-api. For latest docs, please refer https://github.com/Welthungerhilfe/cgm-api
+    This may not be up to date steps to setup cgm-api. For latest docs, please refer https://github.com/Welthungerhilfe/cgm-api
 
     Other useful commands to debug cgm-api
 
