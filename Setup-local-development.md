@@ -17,18 +17,19 @@ Guide to setup local development environment
     Note:
     This may not be up to date steps to setup cgm-api. For latest docs, please refer https://github.com/Welthungerhilfe/cgm-api
 
-    Other useful commands to debug cgm-api
+    Other useful commands to debug cgm-api:
 
-    To tear down the environment run
+    ```
+    # To tear down the environment run
     `docker-compose down`
 
-    To view logs run `docker-compose logs --follow {service}` where service is a key under services in `docker-compose.yml`. For example:
+    # To view logs run `docker-compose logs --follow {service}` where service is a key under services in `docker-compose.yml`. For example:
     `docker-compose logs --follow api`
 
-    The local database, blob storage and certificates are persisted in named docker volumes. These can be removed by hand with docker volume commands, but the easy way to get a clean slate is:
+    # The local database, blob storage and certificates are persisted in named docker volumes. These can be removed by hand with docker volume commands, but the easy way to get a clean slate is:
     `docker-compose down -v`
     where the -v flag removes all named volumes.
-
+    ```
 
 2. Insert the data in cgm-api using **cgm-ingestion-tool**
 
