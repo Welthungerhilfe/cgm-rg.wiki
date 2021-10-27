@@ -42,7 +42,7 @@ Guide to setup local development environment
 
     c. Create docker image
 
-    `docker build --tag etlservice:1.0 --file ./Dockerfile .`
+    `docker build --tag etlservice:1.0 .`
 
     d. Get the ip address of the local machine. (e.g. for Unix you can use: `ifconfig`) [help](https://stackoverflow.com/questions/8529181/which-terminal-command-to-get-just-ip-address-and-nothing-else)
 
