@@ -62,7 +62,7 @@ Guide to setup local development environment
 
     b. Build the cgm-rg image 
     
-    `docker build --tag rgservice:1.0 --file ./Dockerfile .`
+    `docker build --tag rgservice:1.0 .`
 
     c. Get the ip address of the local machine. Use below command for Unix
     
